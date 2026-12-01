@@ -1,8 +1,9 @@
 # krakend-pubsub
-a pubsub backend for the KrakenD framework
+Publish/subscribe backends for KrakenD and the [Lura Project](https://luraproject.org/). See the [documentation](https://www.krakend.io/docs/backends/pubsub/).
 
 ## Backends
 
+- Apache Kafka
 - AWS SNS (Simple Notification Service) and SQS (Simple Queueing Service)
 - Azure Service Bus Topic and Subscription
 - GCP PubSub
